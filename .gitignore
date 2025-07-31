@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pkl
+*.h5
+
+# Data files
+*.csv
+*.xlsx
+data/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Environment
+.env
+
+# VSCode config
+.vscode/
+
+venv/
